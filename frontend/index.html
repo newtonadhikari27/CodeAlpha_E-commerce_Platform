@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaMart — Everything you love, one store away</title>
+  <meta name="description" content="NovaMart e-commerce store — Django REST Framework + vanilla JavaScript. Shop electronics, fashion, home and more with cash on delivery.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+  <div id="navbar-root"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="hero-eyebrow">CodeAlpha Full-Stack Internship &mdash; Task 1</span>
+        <h1>Everything you love,<br><span class="accent">one store away.</span></h1>
+        <p class="hero-sub">A clean, modern shopping experience with honest prices and cash on delivery. Explore tech, fashion, home essentials and more.</p>
+        <div class="hero-actions">
+          <a href="products.html" class="btn btn-primary btn-lg">Shop now
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="products.html?sort=rating" class="btn btn-outline btn-lg">Top rated</a>
+        </div>
+        <ul class="hero-perks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Free shipping</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Cash on delivery</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>7-day easy returns</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="container page">
+      <!-- Categories -->
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Browse</p>
+            <h2>Shop by category</h2>
+          </div>
+        </div>
+        <div class="category-grid" id="categoryGrid">
+          <div class="loading-block">Loading categories...</div>
+        </div>
+      </section>
+
+      <!-- Featured -->
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Handpicked</p>
+            <h2>Featured products</h2>
+          </div>
+          <a class="link" href="products.html">View all
+            <svg style="width:13px;height:13px;vertical-align:-1px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="product-grid" id="featuredGrid">
+          <div class="loading-block">Loading products...</div>
+        </div>
+      </section>
+
+      <!-- Promo banner -->
+      <section class="section">
+        <div class="promo">
+          <div>
+            <h3>Tech week &mdash; up to 40% off electronics</h3>
+            <p>Headphones, smart watches, speakers and more. Limited stock, honest prices.</p>
+          </div>
+          <a href="products.html?category=Electronics" class="btn btn-white btn-lg">Shop electronics</a>
+        </div>
+      </section>
+
+      <!-- New arrivals -->
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Just landed</p>
+            <h2>New arrivals</h2>
+          </div>
+          <a class="link" href="products.html?sort=newest">View all
+            <svg style="width:13px;height:13px;vertical-align:-1px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="product-grid" id="newGrid">
+          <div class="loading-block">Loading products...</div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="footer-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

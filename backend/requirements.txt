@@ -1,0 +1,15 @@
+# Django
+Django==4.2.30
+
+# REST API
+djangorestframework==3.17.2
+djangorestframework-simplejwt==5.5.1
+
+# CORS handling (so the frontend can also be served from another port)
+django-cors-headers==4.9.0
+
+# Reads backend/.env configuration file
+python-dotenv==1.2.2
+
+# Image handling for product photos (ImageField)
+Pillow==11.3.0

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in — NovaMart</title>
+  <meta name="description" content="Log in to your NovaMart account.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="login">
+  <div id="navbar-root"></div>
+
+  <main class="auth-wrap">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <a href="index.html" class="brand"><span class="brand-mark">N</span>NovaMart</a>
+      </div>
+      <h1 class="auth-title">Welcome back</h1>
+      <p class="auth-sub">Log in to shop, track orders and manage your profile.</p>
+
+      <div class="form-error" id="loginError"></div>
+
+      <form id="loginForm" novalidate>
+        <div class="form-group">
+          <label class="label" for="lEmail">Email <span class="req">*</span></label>
+          <input type="email" class="input" id="lEmail" placeholder="you@example.com" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label class="label" for="lPassword">Password <span class="req">*</span></label>
+          <input type="password" class="input" id="lPassword" placeholder="Your password" autocomplete="current-password" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-block" id="loginBtn">Log in</button>
+      </form>
+
+      <p class="auth-alt">New to NovaMart? <a class="link" href="register.html">Create an account</a></p>
+
+      <div class="demo-hint">
+        <strong>Demo accounts</strong> (created by <code>seed_data</code>):<br>
+        Customer: jane@example.com &mdash; User@1234<br>
+        Admin: admin@novamart.dev &mdash; Admin@1234
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

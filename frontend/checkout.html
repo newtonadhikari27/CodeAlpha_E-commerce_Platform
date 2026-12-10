@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — NovaMart</title>
+  <meta name="description" content="Enter shipping details and place your cash-on-delivery order.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="checkout">
+  <div id="navbar-root"></div>
+
+  <main class="page container">
+    <!-- Order confirmation (hidden until an order succeeds) -->
+    <div class="success-panel hidden" id="successPanel">
+      <div class="success-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h1>Order placed!</h1>
+      <p>Thank you for shopping with NovaMart. Your order has been received and will ship soon.</p>
+      <div class="order-id-chip" id="orderIdText">ORD-...</div>
+      <p class="mt-1">Payment method: <strong>Cash on Delivery</strong> &mdash; please pay in cash when your package arrives.</p>
+      <div class="success-actions">
+        <a href="orders.html" class="btn btn-primary">Track my order</a>
+        <a href="products.html" class="btn btn-outline">Continue shopping</a>
+      </div>
+    </div>
+
+    <!-- Checkout form -->
+    <div id="checkoutContent">
+      <header class="page-head">
+        <h1>Checkout</h1>
+        <p class="muted">Almost there &mdash; tell us where to deliver.</p>
+      </header>
+
+      <div class="checkout-layout">
+        <section class="card" style="padding:26px">
+          <div class="form-error" id="checkoutError"></div>
+          <form id="checkoutForm" novalidate>
+            <h3 class="mb-2">Shipping details</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="label" for="cName">Full name <span class="req">*</span></label>
+                <input type="text" class="input" id="cName" placeholder="Jane Cooper" autocomplete="name" required>
+              </div>
+              <div class="form-group">
+                <label class="label" for="cEmail">Email <span class="req">*</span></label>
+                <input type="email" class="input" id="cEmail" placeholder="you@example.com" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="label" for="cPhone">Phone number <span class="req">*</span></label>
+              <input type="tel" class="input" id="cPhone" placeholder="+1 555 000 1234" autocomplete="tel" required>
+            </div>
+            <div class="form-group">
+              <label class="label" for="cAddress">Full address <span class="req">*</span></label>
+              <textarea class="textarea" id="cAddress" placeholder="Street, city, postal code..." required></textarea>
+            </div>
+
+            <h3 class="mb-2 mt-3">Payment method</h3>
+            <label class="pay-option">
+              <input type="radio" name="payment" value="COD" checked>
+              <span>
+                <h4>Cash on Delivery (COD)</h4>
+                <p>Pay in cash when your order arrives at your door. No prepayment needed.</p>
+              </span>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block mt-3" id="placeOrderBtn">Place order</button>
+          </form>
+        </section>
+
+        <aside class="summary-card" id="checkoutSummary">
+          <h3>Your order</h3>
+          <div id="summaryItems">
+            <div class="loading-block">Loading cart...</div>
+          </div>
+          <div class="sum-row mt-2"><span>Subtotal</span><strong id="coSubtotal">$0.00</strong></div>
+          <div class="sum-row"><span>Shipping</span><strong class="free">Free</strong></div>
+          <div class="sum-total"><span>Total</span><span id="coTotal">$0.00</span></div>
+          <p class="summary-note">Stock is re-validated on the server when you place the order.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+/* ============================================================
+   Responsive rules — tablet & mobile breakpoints
+   ============================================================ */
+
+/* ---------- Tablets (<= 1024px) ---------- */
+@media (max-width: 1024px) {
+  .nav-search { width: 180px; }
+  .shop-layout { grid-template-columns: 220px 1fr; gap: 20px; }
+  .detail-layout { gap: 30px; }
+  .account-layout { grid-template-columns: 280px 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- Small tablets (<= 900px) ---------- */
+@media (max-width: 900px) {
+  .shop-layout, .cart-layout, .checkout-layout, .account-layout { grid-template-columns: 1fr; }
+  .shop-sidebar { position: static; flex-direction: row; flex-wrap: wrap; }
+  .shop-sidebar .filter-card { flex: 1 1 220px; }
+  .summary-card { position: static; }
+  .profile-card { position: static; }
+  .detail-layout { grid-template-columns: 1fr; gap: 24px; }
+  .detail-media { max-width: 520px; margin: 0 auto; }
+
+  /* Admin sidebar becomes a horizontal tab bar */
+  .admin-layout { grid-template-columns: 1fr; }
+  .admin-sidebar {
+    position: static;
+    height: auto;
+    flex-direction: row;
+    align-items: center;
+    overflow-x: auto;
+    padding: 10px 14px;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    gap: 6px;
+  }
+  .admin-nav-label, .admin-sidebar .spacer { display: none; }
+  .admin-nav { display: flex; gap: 6px; flex-wrap: nowrap; }
+  .admin-nav a { white-space: nowrap; }
+  .admin-main { padding: 20px 16px; }
+  .admin-form-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- Phones (<= 640px) ---------- */
+@media (max-width: 640px) {
+  .page { padding: 24px 0 56px; }
+
+  /* Navbar: hide search + links, show hamburger */
+  .nav-search { display: none; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px 16px 14px;
+    box-shadow: var(--shadow-md);
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: 12px 14px; font-size: 15px; }
+  .hamburger { display: grid; }
+
+  .auth-area .btn-ghost { display: none; } /* keep only the accent button */
+
+  .hero { padding: 64px 0 56px; }
+  .hero-sub { font-size: 15.5px; }
+  .hero-perks { gap: 8px 18px; }
+
+  .section { margin-bottom: 44px; }
+  .section-head { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .section-head h2 { font-size: 22px; }
+
+  .product-grid { grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); gap: 13px; }
+  .pc-body { padding: 11px 12px 13px; }
+  .pc-name { font-size: 13.5px; }
+  .pc-price { font-size: 14.5px; }
+
+  .promo { padding: 26px 22px; flex-direction: column; align-items: flex-start; }
+  .promo h3 { font-size: 19px; }
+
+  .detail-info h1 { font-size: 22px; }
+  .detail-price { font-size: 25px; }
+  .detail-actions .btn { flex: 1; }
+
+  .cart-item { grid-template-columns: 64px 1fr; }
+  .ci-media { width: 64px; height: 64px; }
+  .ci-right { grid-column: 1 / -1; justify-content: space-between; }
+
+  .form-grid { grid-template-columns: 1fr; }
+  .form-grid .full { grid-column: auto; }
+
+  .order-head { flex-wrap: wrap; }
+  .order-head-right { width: 100%; justify-content: space-between; }
+
+  .admin-form-grid { grid-template-columns: 1fr; }
+  .stat-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .stat-card { padding: 14px; }
+  .stat-value { font-size: 19px; }
+
+  .footer-grid { grid-template-columns: 1fr; gap: 26px; padding-top: 40px; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+
+  .toast-root { left: 16px; right: 16px; bottom: 16px; }
+  .toast { max-width: none; }
+
+  .timeline .tl-label { font-size: 10px; }
+}
+
+/* ---------- Tiny phones (<= 400px) ---------- */
+@media (max-width: 400px) {
+  .product-grid { grid-template-columns: 1fr 1fr; }
+  .auth-card { padding: 26px 20px; }
+  .hero h1 { font-size: 2rem; }
+}

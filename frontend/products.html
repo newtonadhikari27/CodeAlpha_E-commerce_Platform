@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — NovaMart</title>
+  <meta name="description" content="Browse the full NovaMart catalogue: search, filter by category, sort by price or rating.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="products">
+  <div id="navbar-root"></div>
+
+  <main class="page container">
+    <header class="page-head">
+      <h1>All products</h1>
+      <p class="muted" id="resultCount">Loading products...</p>
+    </header>
+
+    <div class="shop-layout">
+      <aside class="shop-sidebar">
+        <div class="filter-card">
+          <h3>Search</h3>
+          <form id="shopSearchForm">
+            <input type="search" class="input" id="shopSearchInput" placeholder="Search products...">
+          </form>
+        </div>
+        <div class="filter-card">
+          <h3>Categories</h3>
+          <ul class="cat-filter" id="catFilter"></ul>
+        </div>
+        <div class="filter-card">
+          <h3>Sort by</h3>
+          <select class="select" id="sortSelect">
+            <option value="newest">Newest first</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Top rated</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+        <button class="btn btn-outline btn-block" id="resetFilters">Reset filters</button>
+      </aside>
+
+      <section>
+        <div class="product-grid" id="productsGrid">
+          <div class="loading-block">Loading products...</div>
+        </div>
+        <nav class="pagination" id="pagination" aria-label="Pagination"></nav>
+      </section>
+    </div>
+  </main>
+
+  <div id="footer-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
