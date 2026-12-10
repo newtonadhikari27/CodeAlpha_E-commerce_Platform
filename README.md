@@ -1,6 +1,6 @@
 # NovaMart — CodeAlpha E-Commerce Store
 
-A complete, modern e-commerce web application built for the **CodeAlpha Full-Stack Internship (Task 1)**.
+A complete, modern e-commerce web application built for the **CodeAlpha Full-Stack Internship **.
 
 - **Backend:** Python + Django + Django REST Framework + Simple JWT
 - **Frontend:** HTML5, CSS3, vanilla JavaScript (Fetch API) — no frameworks
